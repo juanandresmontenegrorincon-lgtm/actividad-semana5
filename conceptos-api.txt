@@ -1,0 +1,13 @@
+¿Qué hace la ruta POST /reporte?
+
+- Recibe una solicitud HTTP de tipo POST que contiene un objeto JSON, por ejemplo:
+  { "mensaje": "Hay un bache frente a la escuela" }
+- El servidor extrae ese mensaje (req.body.mensaje) y responde con otro JSON:
+  { "estado": "Reporte recibido", "mensaje": "Hay un bache frente a la escuela" }
+
+¿Para qué podría servir en una aplicación comunitaria?
+
+- Para que los vecinos reporten problemas (baches, fugas de agua, árboles caídos).
+- Para enviar alertas de seguridad o emergencias.
+- Para recolectar sugerencias de mejora del barrio.
+- Podría combinarse con una base de datos para guardar todos los reportes y consultarlos después.

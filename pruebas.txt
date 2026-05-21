@@ -1,0 +1,5 @@
+Pruebas realizadas en el servidor:
+
+- http://localhost:3000/ -> Muestra "Servidor activo". Es la ruta principal.
+- http://localhost:3000/saludo -> Muestra "Hola comunidad". Un saludo genérico.
+- http://localhost:3000/mensaje/juan -> Muestra "Hola juan". El servidor toma el valor "juan" de la URL y lo incluye en la respuesta.
